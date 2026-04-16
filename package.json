@@ -1,0 +1,14 @@
+{
+  "name": "aivation-dispatch",
+  "version": "1.0.0",
+  "description": "Part 135 Charter Dispatch & Scheduling MVP",
+  "scripts": {
+    "backend": "cd backend && node server.js",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "start \"Aivation API\" cmd /k \"cd backend && node server.js\" && start \"Aivation UI\" cmd /k \"cd frontend && npm run dev\""
+  },
+  "dependencies": {
+    "pdfkit": "^0.18.0",
+    "pptxgenjs": "^4.0.1"
+  }
+}
